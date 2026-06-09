@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-surface: #0f0f12;
+  --color-surface-raised: #18181f;
+  --color-surface-overlay: #22222c;
+  --color-border: #2e2e3a;
+  --color-accent: #6366f1;
+  --color-accent-hover: #818cf8;
+  --color-text: #f4f4f5;
+  --color-text-muted: #a1a1aa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-surface);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+input[type="range"] {
+  accent-color: var(--color-accent);
+}
+
+.checkerboard {
+  background-color: #1a1a22;
+  background-image:
+    linear-gradient(45deg, #22222c 25%, transparent 25%),
+    linear-gradient(-45deg, #22222c 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #22222c 75%),
+    linear-gradient(-45deg, transparent 75%, #22222c 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+}
